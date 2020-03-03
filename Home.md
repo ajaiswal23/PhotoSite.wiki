@@ -11,14 +11,14 @@ https://youtu.be/ht86bfDtE3c
 ### 1. /user/index
 Shows the list of users
 
-![](/home/aditya/Pictures/1.png)
+![1](https://user-images.githubusercontent.com/25487863/75739947-340b0a80-5cbb-11ea-918e-7d8d65523dad.png)
+
 
 ### /photo/index
 Shows the user's photo and comments on it
 
-![](/home/aditya/Pictures/2.png)
+![3](https://user-images.githubusercontent.com/25487863/75739962-3ff6cc80-5cbb-11ea-9ce5-927028fd10cf.png)
 
-![](/home/aditya/Pictures/3.png)
-
+![2](https://user-images.githubusercontent.com/25487863/75739952-379e9180-5cbb-11ea-9246-b1a7fc597549.png)
 # Issue 
 Had to change operating system as installing issue were not resolving
