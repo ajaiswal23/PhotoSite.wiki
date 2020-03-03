@@ -11,12 +11,12 @@ https://youtu.be/ht86bfDtE3c
 ### 1. /user/index
 Shows the list of users
 
-![](/home/aditya/Pictures/Screenshot from 2020-03-02 19-06-48.png)
+[[/home/aditya/Pictures/Screenshot from 2020-03-02 19-06-48.png]]
 
 ### /photo/index
 Shows the user's photo and comments on it
 
-![](/home/aditya/Pictures/Screenshot from 2020-03-02 19-06-55.png)
+[[![](/home/aditya/Pictures/Screenshot from 2020-03-02 19-06-55.png)]]
 
 ![](/home/aditya/Pictures/Screenshot from 2020-03-02 19-07-02.png)
 
